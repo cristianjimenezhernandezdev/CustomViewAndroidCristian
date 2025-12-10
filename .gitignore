@@ -1,0 +1,72 @@
+# Android/Gradle standard
+# Built application files
+*.apk
+*.ap_
+*.aab
+
+# Generated files
+bin/
+gen/
+out/
+
+# Gradle
+.gradle/
+build/
+**/build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Local configuration files
+local.properties
+
+# Log files
+*.log
+
+# IntelliJ/Android Studio
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Keystore files (keep out of VCS unless intended)
+*.jks
+*.keystore
+
+# NDK
+obj/
+
+# Google Services (if present, prefer environment or CI secrets)
+# google-services.json
+# GoogleService-Info.plist
+
+# Media cache
+captures/
+
+# Misc
+.DS_Store
+Thumbs.db
+
+# Kotlin/Java
+*.class
+
+# Gradle caches
+.gradle/
+
+# JetBrains
+/.fleet/
+
+# Build outputs (app)
+app/build/
+
+# Other intermediates
+**/intermediates/
+**/outputs/
+**/tmp/
+
+# Signing configs
+*.pem
+*.pub
+*.key
+
+# VSCode
+.vscode/
+
